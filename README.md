@@ -1,4 +1,4 @@
-# Smart Line Investment — Loan & Leasing Management System
+# Year 03.01 Project
 
 A web-based loan and vehicle-leasing management system for a Sri Lankan micro-finance company, built as a **4-member university group project**. It replaces a paper-based lending process with a single, role-based workflow that tracks every application from submission through verification, credit assessment, approval, legal agreement, disbursal, repayment and collections.
 

@@ -1,0 +1,324 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #F8FAFC;
+  --bg-secondary: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --border-subtle: #E2E8F0;
+  --accent-blue: #2563EB;
+}
+
+html.dark {
+  --bg-primary: #070C18;
+  --bg-secondary: #0F172A;
+  --bg-card: #131E36;
+  --border-subtle: #1E293B;
+  --accent-blue: #2563EB;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-primary);
+  color: #0F172A;
+  -webkit-font-smoothing: antialiased;
+}
+
+html.dark body {
+  background-color: #070C18;
+  color: #F1F5F9;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+html.dark ::-webkit-scrollbar-track {
+  background: #0B1120;
+}
+
+html.dark ::-webkit-scrollbar-thumb {
+  background: #334155;
+  border-radius: 9999px;
+}
+
+html.dark ::-webkit-scrollbar-thumb:hover {
+  background: #475569;
+}
+
+/* Glassmorphism effects */
+.glass-panel {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+html.dark .glass-panel {
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  transition: all 0.25s ease-in-out;
+}
+
+html.dark .glass-card {
+  background: rgba(19, 30, 54, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.glass-card:hover {
+  border-color: rgba(59, 130, 246, 0.35);
+  box-shadow: 0 10px 25px -5px rgba(37, 99, 235, 0.12);
+  transform: translateY(-2px);
+}
+
+/* Ant Design Global Overrides */
+.ant-layout {
+  background: var(--bg-primary) !important;
+}
+
+html.dark .ant-layout {
+  background: #070C18 !important;
+}
+
+html.dark .ant-layout-sider {
+  background: #0B1120 !important;
+  border-right: 1px solid #1E293B;
+}
+
+html.dark .ant-menu-dark {
+  background: #0B1120 !important;
+}
+
+html.dark .ant-menu-dark .ant-menu-item-selected {
+  background-color: #1D4ED8 !important;
+}
+
+.ant-card {
+  border-radius: 12px;
+}
+
+/* Light mode defaults for Ant Design Card, Table, Modal containers */
+html:not(.dark) .ant-card {
+  background-color: #FFFFFF !important;
+  border-color: #E2E8F0 !important;
+  color: #0F172A !important;
+}
+
+html:not(.dark) .ant-card-head {
+  border-bottom: 1px solid #F1F5F9 !important;
+}
+
+html:not(.dark) .ant-card-head-title {
+  color: #0F172A !important;
+}
+
+html:not(.dark) .ant-table {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+}
+
+html:not(.dark) .ant-table-thead > tr > th {
+  background-color: #F8FAFC !important;
+  color: #475569 !important;
+  font-weight: 600;
+  border-bottom: 1px solid #E2E8F0 !important;
+}
+
+html:not(.dark) .ant-table-tbody > tr > td {
+  border-bottom: 1px solid #F1F5F9 !important;
+  color: #1E293B !important;
+}
+
+html:not(.dark) .ant-table-tbody > tr:hover > td {
+  background-color: #F8FAFC !important;
+}
+
+html:not(.dark) .ant-modal-content {
+  background-color: #FFFFFF !important;
+  color: #0F172A !important;
+  border: 1px solid #E2E8F0 !important;
+}
+
+html:not(.dark) .ant-modal-header {
+  background-color: #FFFFFF !important;
+  border-bottom: 1px solid #F1F5F9 !important;
+}
+
+html:not(.dark) .ant-modal-title {
+  color: #0F172A !important;
+}
+
+html:not(.dark) .ant-dropdown-menu {
+  background-color: #FFFFFF !important;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08);
+}
+
+html:not(.dark) .ant-descriptions-item-label {
+  color: #475569 !important;
+  background-color: #F8FAFC !important;
+}
+
+html:not(.dark) .ant-descriptions-item-content {
+  color: #0F172A !important;
+}
+
+html:not(.dark) .ant-tabs-nav {
+  border-bottom: 1px solid #E2E8F0 !important;
+}
+
+html:not(.dark) .ant-tabs-tab {
+  color: #64748B !important;
+}
+
+html:not(.dark) .ant-tabs-tab.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: #2563EB !important;
+  font-weight: 600;
+}
+
+/* Light mode form inputs (Input, TextArea, Select, DatePicker) */
+html:not(.dark) .ant-input,
+html:not(.dark) .ant-input-affix-wrapper,
+html:not(.dark) .ant-input-textarea textarea {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html:not(.dark) .ant-input::placeholder,
+html:not(.dark) .ant-input-textarea textarea::placeholder {
+  color: #94a3b8 !important;
+}
+
+html:not(.dark) .ant-select:not(.ant-select-customize-input) .ant-select-selector {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html:not(.dark) .ant-picker {
+  background-color: #ffffff !important;
+  border-color: #cbd5e1 !important;
+  color: #0f172a !important;
+}
+
+html:not(.dark) .ant-picker-input > input {
+  color: #0f172a !important;
+}
+
+html:not(.dark) .ant-form-item-label > label {
+  color: #334155 !important;
+}
+
+/* ---- Sidebar ----
+   Draw the divider on the full-height sider, not on the (shorter) menu. */
+html:not(.dark) .ant-layout-sider {
+  border-right: 1px solid #E2E8F0 !important;
+}
+
+.ant-layout-sider .ant-menu-inline {
+  border-inline-end: none !important;
+}
+
+/* ---- Table consistency ----
+   Wide tables scroll inside their card instead of clipping the last
+   columns; headers and reference numbers / amounts stay on one line. */
+.ant-table-content {
+  overflow-x: auto;
+}
+
+.ant-table-thead > tr > th {
+  white-space: nowrap;
+}
+
+.ant-table:not(.ant-table-small):not(.ant-table-middle) .ant-table-thead > tr > th,
+.ant-table:not(.ant-table-small):not(.ant-table-middle) .ant-table-tbody > tr > td {
+  padding: 12px 10px;
+}
+
+.ant-table-tbody .font-mono,
+.ant-table-tbody .ant-tag,
+.ant-table-tbody .ant-btn {
+  white-space: nowrap;
+}
+
+/* Keep the last (Action) column visible when a wide table scrolls.
+   position: sticky is a no-op when the table already fits. */
+.ant-table-content .ant-table-thead > tr > th:last-child,
+.ant-table-content .ant-table-tbody > tr > td:last-child {
+  position: sticky;
+  right: 0;
+  z-index: 2;
+}
+
+html:not(.dark) .ant-table-content .ant-table-tbody > tr > td:last-child {
+  background-color: #FFFFFF;
+}
+
+html.dark .ant-table-content .ant-table-tbody > tr > td:last-child {
+  background-color: #0F172A;
+}
+
+/* Long text inside stepper titles should wrap rather than be clipped */
+.ant-steps-item-title {
+  white-space: normal;
+  line-height: 1.35 !important;
+}
+
+.ant-btn-primary {
+  box-shadow: 0 4px 14px 0 rgba(37, 99, 235, 0.25);
+  font-weight: 500;
+}
+
+.ant-input-affix-wrapper,
+.ant-input {
+  border-radius: 8px;
+}
+
+/* Micro-animations */
+@keyframes pulseGlow {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulseGlow 4s infinite ease-in-out;
+}

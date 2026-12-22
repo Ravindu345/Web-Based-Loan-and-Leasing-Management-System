@@ -1,0 +1,5 @@
+# Copy this file to application-local.yml (gitignored) and fill in your values.
+# These fill the ${...} placeholders in application.yml; real environment
+# variables of the same name still take precedence.
+DB_USERNAME: root
+DB_PASSWORD: change-me
